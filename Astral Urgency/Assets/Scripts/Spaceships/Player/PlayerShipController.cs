@@ -1,4 +1,4 @@
-using CST.Shared.Resources;
+using CSTGames.SharedResources;
 using UnityEngine;
 
 public class PlayerShipController : SpaceshipControllerBase
