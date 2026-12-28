@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "Astral Urgency.sln"
+    "dotnet.defaultSolution": "Astral Urgency.slnx"
 }
