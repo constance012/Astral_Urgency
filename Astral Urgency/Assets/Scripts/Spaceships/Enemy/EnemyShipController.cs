@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using CST.Shared.Resources;
+using CSTGames.SharedResources;
 using UnityEngine;
 
 public class EnemyShipController : SpaceshipControllerBase
